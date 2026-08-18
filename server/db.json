@@ -1,0 +1,147 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Headphones",
+      "category": "Audio",
+      "price": 2499,
+      "stock": 15,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+      "sales": 128
+    },
+    {
+      "id": "2",
+      "name": "Smart Watch",
+      "category": "Wearables",
+      "price": 4999,
+      "stock": 8,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+      "sales": 104
+    },
+    {
+      "id": "3",
+      "name": "Bluetooth Speaker",
+      "category": "Audio",
+      "price": 2199,
+      "stock": 12,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1",
+      "sales": 96
+    },
+    {
+      "id": "4",
+      "name": "Mechanical Keyboard",
+      "category": "Computer Accessories",
+      "price": 3599,
+      "stock": 10,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+      "sales": 89
+    },
+    {
+      "id": "5",
+      "name": "Wireless Mouse",
+      "category": "Computer Accessories",
+      "price": 1299,
+      "stock": 20,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db",
+      "sales": 83
+    },
+    {
+      "id": "6",
+      "name": "USB-C Power Bank",
+      "category": "Power Accessories",
+      "price": 1899,
+      "stock": 0,
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1609592424856-7f3b7d8b9b5c",
+      "sales": 76
+    },
+    {
+      "id": "7",
+      "name": "4K Smart TV",
+      "category": "Television",
+      "price": 42999,
+      "stock": 5,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1",
+      "sales": 68
+    },
+    {
+      "id": "8",
+      "name": "Gaming Monitor",
+      "category": "Computer Accessories",
+      "price": 18999,
+      "stock": 7,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf",
+      "sales": 61
+    },
+    {
+      "id": "9",
+      "name": "Tablet",
+      "category": "Tablets",
+      "price": 15999,
+      "stock": 9,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0",
+      "sales": 55
+    },
+    {
+      "id": "10",
+      "name": "Webcam",
+      "category": "Computer Accessories",
+      "price": 3499,
+      "stock": 14,
+      "rating": 4.2,
+      "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+      "sales": 47
+    }
+  ],
+  "orders": [
+    {
+      "id": "1001",
+      "customer": "Arun",
+      "date": "2026-08-05",
+      "status": "Delivered",
+      "total": 5499,
+      "items": 2
+    },
+    {
+      "id": "1002",
+      "customer": "Meera",
+      "date": "2026-08-06",
+      "status": "Pending",
+      "total": 3299,
+      "items": 1
+    },
+    {
+      "id": "1003",
+      "customer": "Rahul",
+      "date": "2026-08-08",
+      "status": "Shipped",
+      "total": 7198,
+      "items": 2
+    },
+    {
+      "id": "1004",
+      "customer": "Anu",
+      "date": "2026-08-10",
+      "status": "Delivered",
+      "total": 4999,
+      "items": 1
+    },
+    {
+      "id": "1005",
+      "customer": "Vishnu",
+      "date": "2026-08-11",
+      "status": "Pending",
+      "total": 1899,
+      "items": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
